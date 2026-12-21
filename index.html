@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mehak — Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a computer engineering student covering software development, AI/ML and data analytics, with filterable projects, skills, hackathon results, education and contact links. Dark theme with a large periwinkle name in the hero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#0a0a14;--ink:#eef0f6;--mut:#9aa1b2;--line:#222739;--card:#11141f;--blue:#7c83f7;--blue2:#a5adff;--yel:#8fb0ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Sans",sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.5vw,44px);margin-bottom:12px}
+a{color:inherit}.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}.lead{color:var(--mut);max-width:62ch;margin:0 0 36px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--yel);color:#12141a;border-color:var(--yel)}
+.chip{display:inline-block;transition:border-color .2s,color .2s;font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.chip:hover{border-color:var(--blue);color:#fff}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.lift{transition:transform .25s,border-color .25s,box-shadow .25s}.lift:hover{transform:translateY(-6px);border-color:var(--blue)!important;box-shadow:0 18px 50px -18px rgba(124,131,247,.55)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:3px}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(9,11,18,.75);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid var(--line)}
+nav b i{color:var(--yel);font-style:normal}
+nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+nav b{font-family:"DM Sans",sans-serif;font-size:20px;margin-right:auto}
+nav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;font-weight:500;opacity:.88;white-space:nowrap;padding:10px 0}nav .links a:hover{opacity:1}
+@media(max-width:720px){nav b{display:none}nav .links{gap:18px;font-size:15px}}
+</style>
+<nav><div class="wrap"><b>mehak<i>.</i>dev</b><div class="links">
+<a href="#about">About</a><a href="#roles">Roles</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<style>
+.hero{background:radial-gradient(600px circle at 90% 0%,rgba(124,131,247,.14),transparent 65%),var(--bg);min-height:calc(100vh - 64px);display:flex;align-items:center;padding:64px 0}
+.hero .wrap{width:100%}
+.hero h1{font-size:clamp(56px,11vw,128px);font-weight:500;letter-spacing:-.045em;line-height:1}
+.hero h1 em{display:block;font-style:normal;background:linear-gradient(90deg,#7c83f7,#8fb0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(17px,2vw,21px);color:var(--mut);max-width:54ch;margin:24px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{border-radius:10px;border:1px solid var(--line)}.btn:hover{border-color:var(--blue)}
+.btn.solid{border-color:var(--blue)}
+</style>
+<header class="hero" id="about"><div class="wrap">
+<h1>Hello, I’m <em>Mehak.</em></h1>
+<p>A final-year Computer Engineering student at Thapar Institute, Patiala, who builds web apps, AI agents and data dashboards, and enjoys taking on hard problems.</p>
+<div class="cta"><a class="btn solid" href="#contact">Get in touch →</a><a class="btn" href="#projects">Learn more</a></div>
+</div></header>
+
+<style>
+.facts{background:var(--card);border-block:1px solid var(--line);padding:32px 0}
+.facts b{color:var(--yel)}.facts span{color:var(--mut)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.facts b{display:block;font-family:"DM Sans",sans-serif;font-size:clamp(28px,3.6vw,40px);line-height:1.1}
+.facts span{font-size:14px}
+@media(max-width:720px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="facts"><div class="wrap">
+<div><b>8.02</b><span>CGPA, through 6th semester</span></div>
+<div><b>2nd</b><span>of 600+ teams, Israel–India Hackathon</span></div>
+<div><b>5</b><span>hackathons — 2 podium finishes, 1 finalist</span></div>
+<div><b>4</b><span>end-to-end projects across web, ML and BI</span></div>
+</div></div>
+
+<style>
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.roles article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.roles .ico{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#7c83f7,#1b2a8f);box-shadow:0 8px 24px -6px rgba(124,131,247,.6);display:grid;place-items:center}
+.roles h3{font-size:24px}.roles p{margin:0;color:var(--mut)}
+.roles .tags{display:flex;flex-wrap:wrap;gap:6px}
+.roles .proof{font-size:14px;border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.roles .proof strong{color:var(--blue2)}
+@media(max-width:900px){.roles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="roles"><div class="wrap">
+<h2>Roles I'm ready for</h2>
+<p class="lead">Three tracks recruiters hire for, and the work that backs each one up.</p>
+<div class="roles">
+<article class="lift">
+<div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8fb0ff" stroke-width="2.2" stroke-linecap="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+<h3>Software Development</h3>
+<p>Full-stack web apps with role-based access, real-time updates and solid database design, built on DSA, OOP, OS, DBMS and networking fundamentals.</p>
+<div class="tags"><span class="chip">C/C++</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">Firebase</span><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span></div>
+<div class="proof"><strong>Proof:</strong> Campus Mobility Service, MediNexa hospital system</div>
+</article>
+<article class="lift">
+<div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8fb0ff" stroke-width="2.2"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 7l3 4M7 17l3-4M14 11l3-4M14 13l3 4"/></svg></div>
+<h3>AI / Machine Learning</h3>
+<p>AI agents built with RAG, Graph RAG and LLM reasoning, plus deep learning with CNNs and transfer learning.</p>
+<div class="tags"><span class="chip">Python</span><span class="chip">Scikit-learn</span><span class="chip">Deep Learning</span><span class="chip">RAG</span><span class="chip">Graph RAG</span><span class="chip">LLMs</span><span class="chip">Pandas</span><span class="chip">NumPy</span></div>
+<div class="proof"><strong>Proof:</strong> Doctor Digital Twin AI, NVIDIA Deep Learning certificate, Sabka AI hackathon 3rd place</div>
+</article>
+<article class="lift">
+<div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8fb0ff" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+<h3>Data Analytics</h3>
+<p>Cleaning, EDA and statistical analysis, then dashboards with KPIs, filters and time-series forecasts that answer business questions.</p>
+<div class="tags"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">MS Excel</span><span class="chip">R</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">EDA</span><span class="chip">Forecasting</span></div>
+<div class="proof"><strong>Proof:</strong> SuperStore Sales Dashboard, MediNexa analytics module</div>
+</article>
+</div>
+</div></section>
+
+<style>
+#projects{background:linear-gradient(180deg,var(--bg),#0d1120 50%,var(--bg))}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{transition:all .2s;font:600 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button:hover{border-color:var(--blue)}.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 8px 24px -8px rgba(124,131,247,.7)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.proj .top{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mut)}
+.proj .tr{font-weight:600;color:var(--blue2)}
+.proj h3{font-size:24px}.proj ul{margin:0;padding-left:18px;color:var(--mut)}.proj li{margin:4px 0}
+.proj .tags{display:flex;flex-wrap:wrap;gap:6px}.proj .chip{background:var(--bg)}
+.proj{animation:pop .4s ease}@keyframes pop{from{opacity:0;transform:scale(.97)}}
+.proj a.go{margin-top:auto;font-weight:600;color:var(--blue2);text-decoration:none;padding:10px 0}.proj a.go:hover{text-decoration:underline}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Each one built end to end. Filter by the kind of role you're hiring for.</p>
+<div class="filters" id="filters">
+<button data-f="all" aria-pressed="true">All</button><button data-f="sde" aria-pressed="false">Software Development</button><button data-f="ml" aria-pressed="false">AI / ML</button><button data-f="data" aria-pressed="false">Data Analytics</button>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.sk{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.sk h3{font-size:17px;font-family:"DM Sans",sans-serif;font-weight:600}
+.sk h3{color:var(--ink)}
+.sk>div{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start;align-content:flex-start}.sk .chip{background:var(--card);border-color:var(--line)}
+@media(max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.sk{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section id="skills"><div class="wrap">
+<h2>Technical skills</h2>
+<p class="lead">The toolkit behind the projects above.</p>
+<div class="skills" id="skills-list"></div>
+</div></section>
+
+<style>
+#achievements{color:#fff;background:radial-gradient(800px circle at 80% 0%,rgba(124,131,247,.25),transparent 60%),#0b0e1a;border-block:1px solid var(--line)}
+#achievements .lead{color:rgba(255,255,255,.85)}
+.ach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ach article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.ach article.top{border-color:rgba(143,176,255,.55);background:linear-gradient(180deg,rgba(143,176,255,.08),var(--card) 60%)}
+.ach .badge{color:var(--blue2)}.ach article.top .badge{color:var(--yel)}
+.ach a{color:var(--blue2)}
+.ach .badge{font-family:"DM Sans",sans-serif;font-weight:700;font-size:28px;line-height:1}
+.ach h3{font-size:18px;font-family:"DM Sans",sans-serif;font-weight:600}
+.ach p{margin:0;font-size:15px;opacity:.9}
+.ach a{margin-top:auto;font-weight:600;font-size:15px;padding:8px 0}
+@media(max-width:900px){.ach{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ach{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="achievements"><div class="wrap">
+<h2>Achievements &amp; certifications</h2>
+<p class="lead">Hackathon results and verified credentials — every card links to the certificate.</p>
+<div class="ach" id="ach"></div>
+</div></section>
+
+<style>
+.edu{display:grid;gap:0}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:24px 0;border-top:1px solid var(--line);align-items:baseline}
+.ed h3{font-size:22px}.ed .when{color:var(--mut);font-size:15px}
+.ed p{margin:0;color:var(--mut)}.ed .score{font-family:"DM Sans",sans-serif;font-weight:700;font-size:26px;color:var(--ink);text-align:end}
+@media(max-width:560px){.ed{grid-template-columns:minmax(0,1fr)}.ed .score{text-align:start}}
+</style>
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="edu">
+<div class="ed"><h3>Thapar Institute of Engineering and Technology, Patiala</h3><div class="score">8.02 CGPA</div><p>B.E. Computer Engineering · CGPA through 6th semester</p><div class="when">Aug 2023 – Jun 2027</div></div>
+<div class="ed"><h3>Dasmesh Public School, Faridkot</h3><div class="score">93.4%</div><p>Class 12, CBSE</p><div class="when">2022 – 2023</div></div>
+<div class="ed"><h3>Dasmesh Public School, Kotkapura</h3><div class="score">97.4%</div><p>Class 10, CBSE</p><div class="when">2020 – 2021</div></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:radial-gradient(700px circle at 20% 50%,rgba(143,176,255,.12),transparent 60%),var(--bg)}
+#contact h2 em{font-style:normal;color:var(--yel)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+#contact p{font-size:18px;margin:0;color:var(--mut)}
+.cl{display:grid;gap:12px}
+.cl a{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink);transition:border-color .2s,transform .2s;border-radius:14px;padding:16px 20px;text-decoration:none;font-weight:600;min-height:56px}
+.cl a span{font-weight:400;color:var(--mut);font-size:14px;overflow-wrap:anywhere;text-align:end}
+.cl a:hover{border-color:var(--yel);transform:translateX(6px)}
+#contact .btn{border-color:var(--yel);margin-top:20px;background:var(--yel);font:600 15px "DM Sans",sans-serif;cursor:pointer;color:#12141a}
+@media(max-width:860px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--bg);border-top:1px solid var(--line);color:var(--mut);padding:24px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section id="contact"><div class="wrap">
+<div>
+<h2>Let's build something <em>together</em></h2>
+<p>Open to software development, AI/ML and data analyst internships and full-time roles. The fastest way to reach me is email.</p>
+<button class="btn" id="copy" type="button">Copy email address</button>
+</div>
+<div class="cl">
+<a href="mailto:mehakjindal6789@gmail.com">Email <span>mehakjindal6789@gmail.com</span></a>
+<a href="mailto:mmehak2_be23@thapar.edu">College email <span>mmehak2_be23@thapar.edu</span></a>
+<a href="https://www.linkedin.com/in/mehak-jindal-0b0711287/" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/mehak-jindal-0b0711287</span></a>
+<a href="https://github.com/Mehak2327" target="_blank" rel="noopener">GitHub <span>github.com/Mehak2327</span></a>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Mehak</span><span>Computer Engineering · Thapar Institute of Engineering and Technology</span></div></footer>
+
+<script>
+{
+const P=[
+{t:"Doctor Digital Twin AI",d:"Dec 2025 – Jan 2026",f:["ml"],tr:"AI / ML",u:"https://github.com/Ishaan0709/Doctor_Digital_Twin.git",
+b:["Built a doctor-support AI agent for patient follow-ups, routine report reviews and longitudinal case analysis.","Integrated RAG, Graph RAG and LLM-based reasoning for context-aware, evidence-grounded clinical insights.","Developed Digital Twin, Historical Case Intelligence, Graph Reasoning and explainable recommendation modules.","Evaluated the system against generic GPT-based consultation approaches."],
+s:["RAG","Graph RAG","LLM reasoning"]},
+{t:"Campus Mobility Service",d:"Oct 2025 – Nov 2025",f:["sde"],tr:"Software Development",u:"https://github.com/Mehak2327/Campus-Ride-Smart-E-Rickshaw-Pooling-System",
+b:["Built a campus platform for ride booking, ride pooling, live driver tracking and OTP-verified boarding.","Developed Student, Driver and Admin modules with role-based authentication and real-time updates using Firebase.","Integrated Leaflet.js for live tracking, pickup and drop-off visualisation and campus-wide route mapping."],
+s:["Firebase","Leaflet.js","Real-time updates"]},
+{t:"MediNexa — Hospital Information & Analytics System",d:"Apr 2025 – May 2025",f:["sde","data"],tr:"Software + Data",u:"https://github.com/Mehak2327/Hospital-Management-System",
+b:["Built a Python–MySQL hospital system for registration, doctor assignment, room allocation, discharge and billing.","Implemented Patient, Doctor, Administrative and Emergency portals with structured workflows.","Wrote SQL and PL/SQL procedures for emergency assignment, room management, billing and queue monitoring.","Built MySQL analytics with Matplotlib for admissions, disease trends, doctor workload, occupancy and revenue."],
+s:["MySQL","SQL","PL/SQL","Matplotlib"]},
+{t:"SuperStore Sales Analysis & Forecasting Dashboard",d:"July 2026",f:["data"],tr:"Data Analytics",u:"https://github.com/Mehak2327/SuperStore-Sales-Analysis-Forecasting-Dashboard",
+b:["Built an interactive Power BI dashboard analysing sales, profit, orders, regional performance and category trends.","Created KPI cards, visuals and interactive filters to compare regions, customer segments and product categories.","Applied time-series analysis and Power BI forecasting to project sales over a 15-day horizon."],
+s:["Power BI","KPI dashboards","Time-series","Forecasting"]}
+];
+const S=[
+["Languages",["C/C++","Python","JavaScript","R","SQL"]],
+["Web development",["React","HTML","CSS","Bootstrap","Tailwind CSS"]],
+["AI / ML",["Scikit-learn","Pandas","NumPy","Deep Learning","Matplotlib","Seaborn"]],
+["Data analysis",["Data Cleaning","EDA","Data Visualization","Statistical Analysis","Power BI","MS Excel"]],
+["Databases",["MySQL","MongoDB"]],
+["Cloud & DevOps",["Docker","GitHub Actions","CI/CD","Render","Vercel"]],
+["Tools",["Git","GitHub","VS Code","Jupyter","Google Colab","Kaggle","Spyder"]],
+["Soft skills",["Communication","Teamwork","Problem-solving","Time management"]],
+["CS fundamentals",["Data Structures & Algorithms","OOP","Operating Systems","DBMS","Computer Networks"]]
+];
+const A=[
+{b:"2nd",t:"Israel–India Hackathon",p:"Placed 2nd among 600+ teams from across India for an innovative, tech-driven solution.",u:"https://drive.google.com/file/d/12yzRFQYTJv6Q59Ufhxs6V78WrQQhVIa0/view",top:1},
+{b:"3rd",t:"Sabka AI: AI for Inclusion Hackathon",p:"National-level AI hackathon by TIET-COE DSAI; recognised for an AI solution focused on inclusion and real-world impact.",u:"https://drive.google.com/file/d/1X6fZFmpUCQLPpHmB0JFBv-7KYnXc80tG/view",top:1},
+{b:"Finalist",t:"Hackspire Hackathon (MLSC)",p:"Reached the final round with a project noted for creativity and technical strength.",u:"https://certificate.givemycertificate.com/c/ef16c32d-33a5-49a3-9280-ebd5e2f8962d"},
+{b:"NVIDIA",t:"Fundamentals of Deep Learning",p:"Neural networks, model training, multi-class classification, CNNs and transfer learning on image datasets.",u:"https://www.coursera.org/account/accomplishments/verify/X7BPT0OWZVUB"},
+{b:"ACM",t:"Hacklipse Hackathon",p:"Built a project under time-bound constraints as a participant in ACM's hackathon.",u:"https://credsverse.com/credentials/7edf020c-de3b-4fee-8257-cb29a9a872b2?preview=1"},
+{b:"CCS",t:"HackTu 7.0",p:"Collaborated on a software solution at the Creative Computing Society hackathon, TIET.",u:"https://drive.google.com/file/d/1q7cKctUU_5PiGfQ0xSwegxKtYP0RiWIw/view?usp=sharing"}
+];
+const g=document.getElementById('grid');
+const draw=f=>{g.innerHTML=P.filter(p=>f==='all'||p.f.includes(f)).map(p=>`<article class="proj lift"><div class="top"><span class="tr">${p.tr}</span><span>${p.d}</span></div><h3>${p.t}</h3><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.s.map(x=>`<span class="chip">${x}</span>`).join('')}</div><a class="go" href="${p.u}" target="_blank" rel="noopener">View code on GitHub →</a></article>`).join('')};
+draw('all');
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw(b.dataset.f)});
+document.getElementById('skills-list').innerHTML=S.map(([h,l])=>`<div class="sk"><h3>${h}</h3><div>${l.map(x=>`<span class="chip">${x.replace(/&/g,'&amp;')}</span>`).join('')}</div></div>`).join('');
+document.getElementById('ach').innerHTML=A.map(a=>`<article class="lift ${a.top?'top':''}"><div class="badge">${a.b}</div><h3>${a.t}</h3><p>${a.p}</p><a href="${a.u}" target="_blank" rel="noopener">View certificate →</a></article>`).join('');
+const c=document.getElementById('copy');
+c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mehakjindal6789@gmail.com');c.textContent='Copied!'}catch(e){c.textContent='mehakjindal6789@gmail.com'}});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cnt=document.querySelectorAll('.facts b');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});
+if(!still){document.querySelectorAll('section h2,section .lead,.roles article,.sk,.ach article,.ed,.facts .wrap>div').forEach((el,k)=>{el.classList.add('rv');el.style.transitionDelay=(k%3)*80+'ms';io.observe(el)})}
+const fo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||still)return;fo.disconnect();cnt.forEach(b=>{const m=b.textContent.match(/^([\d.]+)(.*)$/);if(!m)return;const end=parseFloat(m[1]),dec=m[1].includes('.')?2:0,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1200),v=end*(1-(1-p)**3);b.textContent=v.toFixed(dec)+m[2];if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.5});
+fo.observe(document.querySelector('.facts'));
+}
+</script>
+</body>
+</html>
